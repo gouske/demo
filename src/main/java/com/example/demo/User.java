@@ -6,8 +6,8 @@ import lombok.NoArgsConstructor;
 
 @Entity // 이 클래스를 DB 테이블과 매핑함
 @Getter // 직접 getName() 등을 만들 필요가 없어집니다.
-@NoArgsConstructor
-@Table(name = "USERS") // 테이블 이름을 "USERS"로 지정
+//@NoArgsConstructor
+@Table(name = "users") // 테이블 이름을 "users"로 지정
 public class User {
 
     @Id // 기본키(PK) 지정
@@ -20,7 +20,7 @@ public class User {
     private String email;
 
     // JPA를 위한 기본 생성자 (필수)
-//    public User() {}
+    public User() {}
 
     // 데이터 저장용 생성자
     public User(String name, String email) {
