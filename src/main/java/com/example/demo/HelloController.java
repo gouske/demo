@@ -12,7 +12,7 @@ import java.util.List;
 public class HelloController {
 
     // 2. 캡슐화: 데이터(greeting)를 private으로 숨겨 보호합니다.
-    private String greeting = "안녕하세요, ";
+    private final String greeting = "안녕하세요, ";
 
     @GetMapping("/hello") // 3. 외부와 소통하는 통로(추상화된 인터페이스 역할)
     public String sayHello(@RequestParam(value = "name", defaultValue = "개발자") String name) {
