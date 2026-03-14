@@ -12,12 +12,13 @@ import java.util.List;
 public class HelloController {
 
     // 2. 캡슐화: 데이터(greeting)를 private으로 숨겨 보호합니다.
-    private final String greeting = "안녕하세요, ";
+//    private final String greeting = "안녕하세요, ";
 
     @GetMapping("/hello") // 3. 외부와 소통하는 통로(추상화된 인터페이스 역할)
     public String sayHello(@RequestParam(value = "name", defaultValue = "개발자") String name) {
         // 내부 로직은 외부에서 알 필요가 없습니다. 결과만 돌려줍니다.
-        return greeting + name + "님! 서버가 잘 작동 중입니다.(JDK21)";
+//        return greeting + name + "님! 서버가 잘 작동 중입니다.(JDK21)";
+        return "안녕하세요, " + name + "님! 서버가 잘 작동 중입니다.(JDK21)";
     }
 
     @Autowired // 스프링이 만든 UserRepository 객체를 자동으로 주입함
