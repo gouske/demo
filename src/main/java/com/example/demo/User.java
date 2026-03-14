@@ -28,9 +28,9 @@ public class User {
     }
 
     // Getter (캡슐화된 데이터를 꺼내는 통로)
-    public Long getId() { return id; }
-    public String getName() { return name; }
-    public String getEmail() { return email; }
+//    public Long getId() { return id; }
+//    public String getName() { return name; }
+//    public String getEmail() { return email; }
 
     // User.java 내부 추가
     public void updateName(String name) {
